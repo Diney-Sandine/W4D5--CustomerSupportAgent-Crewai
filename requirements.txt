@@ -1,0 +1,11 @@
+crewai>=0.100.0
+crewai-tools>=0.36.0
+streamlit>=1.40.0
+python-dotenv>=1.0.1
+langchain-openai>=0.3.0
+langchain-community>=0.3.0
+langchain-text-splitters>=0.3.0
+faiss-cpu>=1.9.0
+pypdf>=5.1.0
+gspread>=6.1.0
+google-auth>=2.35.0
